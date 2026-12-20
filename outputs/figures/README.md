@@ -1,0 +1,37 @@
+# Figure legends
+
+![Figure 1. Kidney dysfunction and cause-specific mortality.](P3_Fig1.png)
+
+**Figure 1. Kidney dysfunction and cause-specific mortality.** a,b, Deaths and disability-adjusted life years (DALYs) attributable to kidney dysfunction in GBD 2023. Bars show sex-specific values and lines show both sexes. c, Cause shares within each age group. d, All ages are shown only as a comparator. The older population is a subset of the all-age population.
+
+![Figure 2. Regional mortality attributable to kidney dysfunction.](P3_Fig2.png)
+
+**Figure 2. Regional mortality attributable to kidney dysfunction.** a, Six WHO regions. b, Twenty-one GBD regions. Regions are ordered by decreasing mortality within each classification. Age-standardised rates use a truncated standard for ages 65 years and older. Within each rate column bars extend from zero to the observed maximum across both panels. The classifications overlap and should not be summed. The cardiovascular fraction uses cause-specific death counts. DALYs, disability-adjusted life years.
+
+![Figure 3. Geographic variation in the burden attributable to kidney dysfunction.](P3_Fig3.png)
+
+**Figure 3. Geographic variation in the burden attributable to kidney dysfunction.** GBD 2023 estimates for adults aged 65 years and older, both sexes combined. a,b, Age-standardized rates of deaths and disability-adjusted life years (DALYs) attributable to kidney dysfunction per 100,000 use square-root colour scales. c, The percentage of all deaths attributable to kidney dysfunction accounted for by cardiovascular disease. The base map covers 202 of 204 locations and lacks Tokelau and Tuvalu. d, Countries ranked by estimated attributable deaths across all 204 locations. The axis uses thousands and the labels give rounded counts. Grey indicates unavailable estimates. Maps use the Equal Earth projection and Natural Earth boundaries at 1:50 million from the maps package (v3.4.0).
+
+![Figure 4. Kidney dysfunction, development and health coverage.](P3_Fig4.png)
+
+**Figure 4. Kidney dysfunction, development and health coverage.** a, Median age-standardised mortality attributable to kidney dysfunction and interquartile range (IQR) within each Human Development Index (HDI) tier. b,c, Associations with HDI and the WHO Universal Health Coverage (UHC) Service Coverage Index. d, Ratio of attributable cardiovascular to direct CKD mortality rates, displayed and smoothed on a logarithmic scale. A ratio of one indicates equal rates. All panels use the same 191 of 204 countries and territories with complete HDI and UHC records in 2023. Rates refer to adults aged 65 years or older, standardised to the truncated Segi–Doll population. Each scatter point represents a country or territory. Curves show local quadratic regression (LOESS, span 0.75) with pointwise 95% confidence bands shown within the non-negative plotting domain. Spearman rank correlations use unweighted country estimates. P values are two-sided for correlations. These ecological associations cannot establish causation.
+
+![Figure 5. Divergent trends in cardiovascular and CKD mortality.](P3_Fig5.png)
+
+**Figure 5. Divergent trends in cardiovascular and CKD mortality.** a, Global age-standardised rates at ages 65 years and older, indexed separately to 1990. b, Estimated annual percentage changes (EAPC) and 95% confidence intervals for 2000-2023. c, Das Gupta decomposition of the change in deaths into population size, age structure and age-specific rates. d, Global counts and mortality EAPCs. Indented causes contribute to the cardiovascular disease (CVD) total. Falling rates may coexist with increasing counts. All panels use GBD 2023.
+
+![Figure 6. Kidney dysfunction burden projected to 2050.](P3_Fig6.png)
+
+**Figure 6. Kidney dysfunction burden projected to 2050.** a,b, Global estimates for adults aged 65 years and older. The vertical line marks the final GBD year. The UN World Population Prospects 2024 scenario applies fixed GBD 2023 age-specific rates. The ARIMA model extrapolates GBD 1990-2023 counts. Shading and intervals in d are nominal 95% prediction intervals (PI) using the supplied adjusted model standard errors. The demographic scenario has no model interval. c, Five models were evaluated on 2019-2023. MAPE, mean absolute percentage error. d, Regional changes use each GBD 2023 estimate as a fixed denominator. e, Fits excluding 2019-2021 are sensitivity analyses. DALYs, disability-adjusted life years. Mortality totals were modelled separately from their components.
+
+![Supplementary Figure S1. Study design for cardiovascular and renal burden attributable to kidney dysfunction.](P3_S1.png)
+
+**Supplementary Figure S1. Study design for cardiovascular and renal burden attributable to kidney dysfunction.** a, The five age groups share a truncated Segi–Doll standard with weights summing to 7,000. Estimates are stratified by sex. The oldest group pools three GBD age bands. b, All-cause totals come directly from the kidney dysfunction risk records in the Global Burden of Disease Study (GBD). Cardiovascular deaths are weighted by the attributable fraction for each outcome. The all-age population includes the older group. The World Health Organization reports a service coverage index for universal health coverage (UHC). Of 195 locations with this index, 191 also had HDI data. National associations are ecological. Das Gupta decomposition partitions changes in counts from 2000 to 2023. DALYs are disability-adjusted life years. c, Each outcome contributes three global series for males, females and both sexes. After hold-out testing, the leading model underwent five-year checks starting in 2014, 2016 and 2018. ARIMA denotes an autoregressive integrated moving average model. Sensitivity analyses exclude 2019–2021 and compare constrained ARIMA with a generalised additive model. The demographic scenario applies fixed baseline rates to projected populations. UNDP provides national Human Development Index values.
+
+![Supplementary Figure S2. Cardiorenal pathways and attributed deaths.](P3_S2.png)
+
+**Supplementary Figure S2. Cardiorenal pathways and attributed deaths.** a, A conceptual illustration based on the Discussion. Dashed arrows represent hypotheses that these population data cannot test. b, Global estimates for both sexes aged 65 years and older in GBD 2023. Lines show sums of reported lower and upper endpoints and do not represent newly estimated joint uncertainty intervals. Cardiovascular deaths include ischaemic heart disease, stroke and peripheral artery disease. c, The two components use a common denominator. CKD, chronic kidney disease. Cause-specific totals may differ by one death because of rounding.
+
+![Supplementary Figure S3. Cardiorenal projections by location and cause.](P3_S3.png)
+
+**Supplementary Figure S3. Cardiorenal projections by location and cause.** a,b, Both sexes aged 65 years and older in 2050. The ARIMA model extrapolates GBD 1990-2023 counts. The fixed-rate scenario uses GBD 2023 rates and UN World Population Prospects 2024. Points show the relative difference between the two projections. Lines rescale the nominal 95% prediction interval (PI) for the trend projection, treating the demographic scenario as fixed. They do not quantify uncertainty in both scenarios. c, Independent forecasts of deaths from chronic kidney disease (CKD) and cardiovascular disease (CVD) attributed to kidney dysfunction.
