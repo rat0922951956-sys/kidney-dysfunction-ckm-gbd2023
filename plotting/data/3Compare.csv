@@ -1,0 +1,25 @@
+location,sex,cause_short,measure_std,year,projected_cases,projected_pop,scenario,iso3
+Global,Both,All causes,DALYs,2050,99745501.87573494,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,All causes,Deaths,2050,6294434.382889032,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Attributable CVD,DALYs,2050,57042064.9017725,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Attributable CVD,Deaths,2050,3953624.709888708,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Direct CKD,DALYs,2050,42230528.4795128,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+Global,Both,Direct CKD,Deaths,2050,2340809.673000321,1578015467,Demographic_projection_UN_WPP2024,GLOBAL
+China,Both,All causes,DALYs,2050,19814357.274408657,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,All causes,Deaths,2050,1319341.1510900403,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,Attributable CVD,DALYs,2050,13931065.691661237,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,Attributable CVD,Deaths,2050,1043741.2910549984,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,Direct CKD,DALYs,2050,5767775.446782436,389677404,Demographic_projection_UN_WPP2024,CHN
+China,Both,Direct CKD,Deaths,2050,275599.86003504135,389677404,Demographic_projection_UN_WPP2024,CHN
+India,Both,All causes,DALYs,2050,16874099.95066675,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,All causes,Deaths,2050,904519.6800731611,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,Attributable CVD,DALYs,2050,11896212.913344458,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,Attributable CVD,Deaths,2050,735992.3107458621,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,Direct CKD,DALYs,2050,4929635.466040258,246629256,Demographic_projection_UN_WPP2024,IND
+India,Both,Direct CKD,Deaths,2050,168527.36932729912,246629256,Demographic_projection_UN_WPP2024,IND
+United States of America,Both,All causes,DALYs,2050,6768632.684405687,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,All causes,Deaths,2050,487168.63308704906,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,Attributable CVD,DALYs,2050,2747264.9791036565,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,Attributable CVD,Deaths,2050,222097.71871358308,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,Direct CKD,DALYs,2050,3956054.981923986,88016548,Demographic_projection_UN_WPP2024,USA
+United States of America,Both,Direct CKD,Deaths,2050,265070.914373466,88016548,Demographic_projection_UN_WPP2024,USA
